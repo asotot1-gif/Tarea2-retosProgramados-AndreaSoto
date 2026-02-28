@@ -1,0 +1,239 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+
+}
+
+
+.header-reto2 {
+    text-align: center;
+    padding: 60px 20px 30px 20px;
+}
+
+.header-reto2 h1 {
+    font-size: 50px;     
+    font-weight: bold;
+    color: #747672;
+}
+
+/* SECCIÓN */
+.seccion-iconos {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 100px;         
+    padding: 40px 40px 80px 40px;
+    flex-wrap: wrap;
+}
+
+/* COLUMNAS */
+.columna {
+    width: 280px;
+    text-align: center;
+}
+
+/* ICONOS MÁS GRANDES */
+.icono {
+    width: 130px;         /* MÁS GRANDE */
+    margin-bottom: 25px;
+}
+
+/* TITULOS */
+.columna h2 {
+    color: #666463;
+    margin-bottom: 15px;
+    font-size: 25px;
+    font-weight: bolder;
+}
+
+/* TEXTO */
+.columna p {
+    font-size: 15px;
+    color: #1d1d1e;
+    line-height: 1.6;
+}
+
+/* BOTONES ABAJO IZQUIERDA */
+.botones-inferiores {
+    padding: 20px 40px 60px 40px;
+}
+
+/* RETO3 */
+
+.titulo-principal {
+    font-family: Bolder;
+    font-size: 35px;
+    color: #666463;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+/* RETO4 */
+
+.servicios {
+    background-color: #f8f9fa;
+}
+
+.titulo-seccion {
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+
+/* Íconos */
+.img-icono  {
+    width: 120px;
+    height: auto;
+    margin-bottom: 10px;
+    margin: 0 auto 15px auto;
+    
+}
+/* centrar el texto y los iconos */
+.col-md-3 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+/* RETO5 */
+
+.titulo-reto5 {
+    font-weight: bold;
+    text-align: center;
+    margin: 80px 0 40px 0;
+    color: #666463;
+
+}
+.tres-columnas {
+    margin: 0;
+    padding: 0;
+}
+
+.caja {
+    min-height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 40px;
+    color: white;
+}
+
+.contenido {
+    max-width: 75%;
+}
+
+/* Colores diferentes */
+.caja1 {
+    background-color: #c9b519; 
+}
+
+.caja2 {
+    background-color: #bd36c7; 
+}
+
+.caja3 {
+    background-color: #9425a0; 
+}
+
+.caja h3 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* RETO6 */
+.banner {
+    height: 100vh;
+    background-size: cover;
+    background-position: center;
+    background-image: url("../imagenes/reto6.jpg") ;
+
+    background-color: rgba(180, 23, 180, 0.6);
+    background-blend-mode: multiply;
+
+    box-shadow: inset 0 0 200px rgba(0, 0, 0, 0.7);
+}
+
+/* RETO7 */
+
+.galeria h2 {
+    font-weight: bold;
+}
+
+figure {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.galeria-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 8px;
+    
+
+}
+
+.galeria-grid h5 {
+    margin-top: 10px;
+    font-weight: 600;
+    
+    
+}
+
+.titulo-galeria {
+    font-weight: bolder;
+    color: #635e62;
+    font-size: 80px;
+}
+
+/* RETO8 */
+
+.banner-entrada {
+    height: 100vh;
+    background-image: url("../imagenes/reto8-banner.jpg"); 
+    background-size: cover;
+    background-position: center;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-blend-mode: multiply;
+    box-shadow: inset 0 0 200px rgba(0, 0, 0, 0.7);
+}
+
+
+/* RETO9 */
+
+.instituciones h2 {
+    color: #333;
+    font-size: 2.8rem;
+}
+
+.logo-inst {
+    max-width: 180px;
+    transition: transform 0.3s;
+}
+
+.logo-inst:hover {
+    transform: scale(1.1);
+}
+
+
+/* RETO10 */
+
+.destacado {
+    background-image: url(../imagenes/reto6.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    color: white;
+    position: relative;
+}
+
+.card-articulo img{
+    height: 200px;
+    object-fit:  cover;
+    width: 100%;
+}
